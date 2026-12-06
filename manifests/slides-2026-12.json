@@ -281,6 +281,94 @@
       },
       "tag": "2026-12",
       "existing": false
+    },
+    {
+      "name": "img-d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390.png",
+      "sha256": "d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390",
+      "bytes": 5355,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/CN_renren.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06.png",
+      "sha256": "a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06",
+      "bytes": 6307,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/CN_sina%20weibo.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f.png",
+      "sha256": "dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f",
+      "bytes": 5549,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/CN_tencent%20qzone.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078.png",
+      "sha256": "40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078",
+      "bytes": 5183,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/CN_tencent%20wechat.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-740cf03de4ea99a42782d1f78fe86e61b49d4725cc5c02857748ecb3371ed3b4.png",
+      "sha256": "740cf03de4ea99a42782d1f78fe86e61b49d4725cc5c02857748ecb3371ed3b4",
+      "bytes": 1096,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/arrow_left.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-7c25bbd28fb4a324028c4ea67b103a3889cb68c503330fd68a9ad7231054f2de.png",
+      "sha256": "7c25bbd28fb4a324028c4ea67b103a3889cb68c503330fd68a9ad7231054f2de",
+      "bytes": 1099,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/arrow_right.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-1cb6474a75dae3a55aeba655a42a3eb3ea0378465153008b1ab54af0e0c002b5.png",
+      "sha256": "1cb6474a75dae3a55aeba655a42a3eb3ea0378465153008b1ab54af0e0c002b5",
+      "bytes": 2362,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/clip.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-0a3c156e06683045e01b2d062c3a854fb5278758a7d9e6936ea0a1b5ea10babf.png",
+      "sha256": "0a3c156e06683045e01b2d062c3a854fb5278758a7d9e6936ea0a1b5ea10babf",
+      "bytes": 10806,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/share_icon.png"
+      },
+      "tag": "2026-12",
+      "existing": false
     }
   ]
 }
