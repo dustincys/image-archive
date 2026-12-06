@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "repository": "dustincys/image-archive",
+  "release_tag": "2026-12",
+  "release_id": 469972813,
+  "source_slide_commit": "fe3a3dbc12982fcf60b5ec5b757b445ac5213f51",
+  "assets": [
+    {
+      "name": "img-00c6aba67936e7e19416c474c48a480eadfb6eaf24cb684136f1b30fecc2b5a9.png",
+      "sha256": "00c6aba67936e7e19416c474c48a480eadfb6eaf24cb684136f1b30fecc2b5a9",
+      "bytes": 106742,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/gift.html",
+        "extract": "inline-image",
+        "sha256": "00c6aba67936e7e19416c474c48a480eadfb6eaf24cb684136f1b30fecc2b5a9"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-9e63956d1b277176b292b13fba7f9b048d09ba9804ce66ae00d1346729bd10c2.svg",
+      "sha256": "9e63956d1b277176b292b13fba7f9b048d09ba9804ce66ae00d1346729bd10c2",
+      "bytes": 1300,
+      "content_type": "image/svg+xml",
+      "source": {
+        "inline_base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NiIgaGVpZ2h0PSIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLmi5vnlJ86IOi/m+ihjOS4rSI+PHRpdGxlPuaLm+eUnzog6L+b6KGM5LitPC90aXRsZT48ZmlsdGVyIGlkPSJibHVyIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxNiIvPjwvZmlsdGVyPjxsaW5lYXJHcmFkaWVudCBpZD0icyIgeDI9IjAiIHkyPSIxMDAlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNiYmIiIHN0b3Atb3BhY2l0eT0iLjEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3Atb3BhY2l0eT0iLjEiLz48L2xpbmVhckdyYWRpZW50PjxjbGlwUGF0aCBpZD0iciI+PHJlY3Qgd2lkdGg9Ijc2IiBoZWlnaHQ9IjIwIiByeD0iMyIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI3IpIj48cmVjdCB3aWR0aD0iMzMiIGhlaWdodD0iMjAiIGZpbGw9IiM1NTUiLz48cmVjdCB4PSIzMyIgd2lkdGg9IjQzIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNjdhYzA5Ii8+PHJlY3Qgd2lkdGg9Ijc2IiBoZWlnaHQ9IjIwIiBmaWxsPSJ1cmwoI3MpIi8+PC9nPjxnIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJWZXJkYW5hLEdlbmV2YSxEZWphVnUgU2FucyxzYW5zLXNlcmlmIiB0ZXh0LXJlbmRlcmluZz0iZ2VvbWV0cmljUHJlY2lzaW9uIiBmb250LXNpemU9IjExMCI+PGcgdHJhbnNmb3JtPSJzY2FsZSguMSkiPjxnIGFyaWEtaGlkZGVuPSJ0cnVlIiBmaWxsPSIjMDEwMTAxIj48dGV4dCB4PSIxNzUiIHk9IjE1MCIgZmlsbC1vcGFjaXR5PSIuOCIgZmlsdGVyPSJ1cmwoI2JsdXIpIiB0ZXh0TGVuZ3RoPSIyMzAiPuaLm+eUnzwvdGV4dD48dGV4dCB4PSIxNzUiIHk9IjE1MCIgZmlsbC1vcGFjaXR5PSIuMyIgdGV4dExlbmd0aD0iMjMwIj7mi5vnlJ88L3RleHQ+PC9nPjx0ZXh0IHg9IjE3NSIgeT0iMTQwIiB0ZXh0TGVuZ3RoPSIyMzAiPuaLm+eUnzwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJzY2FsZSguMSkiPjxnIGFyaWEtaGlkZGVuPSJ0cnVlIiBmaWxsPSIjMDEwMTAxIj48dGV4dCB4PSI1MzUiIHk9IjE1MCIgZmlsbC1vcGFjaXR5PSIuOCIgZmlsdGVyPSJ1cmwoI2JsdXIpIiB0ZXh0TGVuZ3RoPSIzMzAiPui/m+ihjOS4rTwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjE1MCIgZmlsbC1vcGFjaXR5PSIuMyIgdGV4dExlbmd0aD0iMzMwIj7ov5vooYzkuK08L3RleHQ+PC9nPjx0ZXh0IHg9IjUzNSIgeT0iMTQwIiB0ZXh0TGVuZ3RoPSIzMzAiPui/m+ihjOS4rTwvdGV4dD48L2c+PC9nPjwvc3ZnPg=="
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-15a8b18f8e22e66e38eb6000f4644c142e8a9c28f005df1dd8643c57c1d8a43f.jpg",
+      "sha256": "15a8b18f8e22e66e38eb6000f4644c142e8a9c28f005df1dd8643c57c1d8a43f",
+      "bytes": 34266,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/134233agtww9t4sl9wg5ut.jpg"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-e0edc6b24a21d2d73734d47abb2827e14d7079ae88efe87755ad36c5e38c5c3e.png",
+      "sha256": "e0edc6b24a21d2d73734d47abb2827e14d7079ae88efe87755ad36c5e38c5c3e",
+      "bytes": 54554,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/1342287r3v4r7aalavrcor.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-32448ac65eca61edc77c448e457bb956dd48a3b5c3170537dd8a0b4bb0b80950.jpg",
+      "sha256": "32448ac65eca61edc77c448e457bb956dd48a3b5c3170537dd8a0b4bb0b80950",
+      "bytes": 61434,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/daogenghuozhong.jpeg"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-16a2a05b7d06d615d6bcea2fcb901081162f4091a5c1ac8b4927bfe65e79f549.gif",
+      "sha256": "16a2a05b7d06d615d6bcea2fcb901081162f4091a5c1ac8b4927bfe65e79f549",
+      "bytes": 3178415,
+      "content_type": "image/gif",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/cn/452b50b61941a7bae16171727978ff3b9f50d24f/doctorstrange-drstrange.gif"
+      },
+      "tag": "2026-11",
+      "existing": true
+    },
+    {
+      "name": "img-18cdf921592431f3c2ee3ed922753028bbbd374fa8c5ea33ae0720da3e52e128.png",
+      "sha256": "18cdf921592431f3c2ee3ed922753028bbbd374fa8c5ea33ae0720da3e52e128",
+      "bytes": 307041,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/Screenshot%202023-04-18%20at%2011.35.25.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-db6df6e4dc94a88d60ec5c4915e603b505c6555f3b53b95a8cd4a7d28fa96d25.jpg",
+      "sha256": "db6df6e4dc94a88d60ec5c4915e603b505c6555f3b53b95a8cd4a7d28fa96d25",
+      "bytes": 222909,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/data_backup.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8.jpg",
+      "sha256": "6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8",
+      "bytes": 221411,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/fe3a3dbc12982fcf60b5ec5b757b445ac5213f51/code_backup.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-f01581d9dfcd683ddcb5083c8e9a21350633bb4166a1afe83a7a5ae5f7d1e870.png",
+      "sha256": "f01581d9dfcd683ddcb5083c8e9a21350633bb4166a1afe83a7a5ae5f7d1e870",
+      "bytes": 72141,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/cn/452b50b61941a7bae16171727978ff3b9f50d24f/scheme_of_path.png"
+      },
+      "tag": "2026-11",
+      "existing": true
+    },
+    {
+      "name": "img-d1869a9e2eb94add4906440eb832fa8753c8b850568ddeabdca06234e2f1c21e.jpg",
+      "sha256": "d1869a9e2eb94add4906440eb832fa8753c8b850568ddeabdca06234e2f1c21e",
+      "bytes": 273508,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/feedback.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-c9fb4a04285a20c1ea593164215cd105cc7498be0258346565c043be592cc20a.jpg",
+      "sha256": "c9fb4a04285a20c1ea593164215cd105cc7498be0258346565c043be592cc20a",
+      "bytes": 226251,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/spatialinfercnv.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-ac29ac9d1ed63e6c6cf68401aef69d2195d6f5e0e6e3e9129618333fb9fb45e7.jpg",
+      "sha256": "ac29ac9d1ed63e6c6cf68401aef69d2195d6f5e0e6e3e9129618333fb9fb45e7",
+      "bytes": 1384310,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/emailscheme.jpg"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-246f93d914e6c6425c9a91c3b717954f2f8fc05041a1115a37bd1ced3da7cd8f.png",
+      "sha256": "246f93d914e6c6425c9a91c3b717954f2f8fc05041a1115a37bd1ced3da7cd8f",
+      "bytes": 23014,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://cdn.jsdelivr.net/gh/dustincys/GPT2Org@main/img/icon.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-03435a1b3479338d88be6ac754383928d0463153a1c8e6f02402088f271be468.png",
+      "sha256": "03435a1b3479338d88be6ac754383928d0463153a1c8e6f02402088f271be468",
+      "bytes": 1660607,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/human_brain_vs_AI.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-53a4bcb7123455b7f4afa98e04bca7837c8d7e3ca028257a75ff16115b02ace9.png",
+      "sha256": "53a4bcb7123455b7f4afa98e04bca7837c8d7e3ca028257a75ff16115b02ace9",
+      "bytes": 1473638,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/AI_RAG_HUMAN_LARNING.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-62f6bccbf49b1aa59acdc24bc4990e653d942611d5a6d1de2c4cd612da7724cd.png",
+      "sha256": "62f6bccbf49b1aa59acdc24bc4990e653d942611d5a6d1de2c4cd612da7724cd",
+      "bytes": 2421387,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/data_hr.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-926a4dbd12a3093de75a3f6f9a79d44677a9d00c9555085bd4d05fc4a8945785.png",
+      "sha256": "926a4dbd12a3093de75a3f6f9a79d44677a9d00c9555085bd4d05fc4a8945785",
+      "bytes": 5105,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/mywebsite_ads.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-b537cb025d30eb992060b8f7b368b9a337b9319f5fedc8b5fb9ff0b34dd31c76.png",
+      "sha256": "b537cb025d30eb992060b8f7b368b9a337b9319f5fedc8b5fb9ff0b34dd31c76",
+      "bytes": 5091,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/qr_me_hit_homepage.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-952826ccdaf8e1b6eae3c1e71d34f844215550c9557fd89291fcb662503ef6a5.png",
+      "sha256": "952826ccdaf8e1b6eae3c1e71d34f844215550c9557fd89291fcb662503ef6a5",
+      "bytes": 3453,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/qr_me_website.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-45b32dc6f754b68868e80aa0f957cf0325434fe9b8ba754761c718c5c56c48d7.jpg",
+      "sha256": "45b32dc6f754b68868e80aa0f957cf0325434fe9b8ba754761c718c5c56c48d7",
+      "bytes": 28175,
+      "content_type": "image/jpeg",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/human-encoder.jpg"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-0ed04e46bac29df5430591cfbf0df257f7f9f6b98d4145726f3cc8ca1b563837.png",
+      "sha256": "0ed04e46bac29df5430591cfbf0df257f7f9f6b98d4145726f3cc8ca1b563837",
+      "bytes": 464255,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/my_research_agent.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-be9bcb215a965d7351c099cd378963259e1c7bbebac169dc9317814f7d3ea746.png",
+      "sha256": "be9bcb215a965d7351c099cd378963259e1c7bbebac169dc9317814f7d3ea746",
+      "bytes": 2123766,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/AI_in_jail.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-1a325b0933ab9d882b977a7daed5c00f56ee68fd9fff34e4320be31d91edb176.png",
+      "sha256": "1a325b0933ab9d882b977a7daed5c00f56ee68fd9fff34e4320be31d91edb176",
+      "bytes": 1932631,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/ai_buffer.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    },
+    {
+      "name": "img-888bde1e5c1a6e062bf279bb27307cf792887ba904907ee2c6c5a9cff9d1656a.png",
+      "sha256": "888bde1e5c1a6e062bf279bb27307cf792887ba904907ee2c6c5a9cff9d1656a",
+      "bytes": 1716633,
+      "content_type": "image/png",
+      "source": {
+        "url": "https://raw.githubusercontent.com/dustincys/slides/bb72d0faf4b902caba50222f2145d343792dc1ac/%E4%BA%BA%E8%84%91%E5%92%8CAI%E5%AF%B9%E6%AF%94%E5%9B%BE.png"
+      },
+      "tag": "2026-12",
+      "existing": false
+    }
+  ]
+}

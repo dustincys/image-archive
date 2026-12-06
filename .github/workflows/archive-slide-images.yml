@@ -1,0 +1,28 @@
+name: Archive verified slide images
+on:
+  push:
+    branches: [automation/archive-slide-images-20261206]
+    paths:
+      - .github/workflows/archive-slide-images.yml
+      - scripts/archive_slides.py
+      - manifests/slides-2026-12.json
+  create:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive-slide-images-2026-12
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.repository == 'dustincys/image-archive' && github.ref == 'refs/heads/automation/archive-slide-images-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify every source and add missing release images
+        run: python3 scripts/archive_slides.py manifests/slides-2026-12.json --publish
+        env:
+          GH_TOKEN: ${{ github.token }}
